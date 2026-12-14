@@ -612,10 +612,12 @@ var PRODUCTS = [
     n:{ar:'دبس التمر',fr:'Sirop de Dattes',en:'Date Syrup'}, en:'DATE SYRUP',
     d:{ar:'بديل صحي للسكر — للحلويات، المشروبات و الفطور',fr:'Alternative saine au sucre — pour pâtisseries, boissons & petit-déjeuner',en:'Healthy sugar swap — for baking, drinks & breakfast'},
     variants:[
+      {g:250,  price:25, img:'images/dahabi.jpg', n:{ar:'دهبي 250غ',fr:'Doré 250g',en:'Golden 250g'}},
       {g:250,  price:25, img:'images/dibs1.jpg'},
-      {g:400,  price:35, img:'images/dibs2.jpg'},
-      {g:900,  price:65, img:'images/dibs3.jpg'},
-      {g:1500, price:85, img:'images/dibs4.jpg'}
+      {g:400,  price:29, img:'images/dibs2.jpg'},
+      {g:900,  price:59, img:'images/dibs3.jpg'},
+      {g:1150, price:79, img:'images/dibs4.jpg'},
+      {g:1500, price:99, img:'images/dibs4.jpg'}
     ]},
   { id:'poudre', badge:'sugar', emoji:'🥄',
     n:{ar:'بودرة التمر',fr:'Poudre de Dattes',en:'Date Powder'}, en:'DATE POWDER',
@@ -631,7 +633,7 @@ var PRODUCTS = [
   { id:'ajina', badge:'bake', emoji:'🍪',
     n:{ar:'عجينة التمر',fr:'Pâte de Dattes',en:'Date Paste'}, en:'DATE PASTE',
     d:{ar:'مثالية للحلويات و البسكويت',fr:'Idéale pour la pâtisserie',en:'Perfect for baking'},
-    variants:[ {g:500, price:40, img:'images/ajina.jpg'} ]}
+    variants:[ {g:500, price:19, img:'images/ajina.jpg'}, {g:1000, price:39, img:'images/ajina.jpg'} ]}
 ];
   var DATES = [
   { id:'majhoul', badge:'dates', emoji:'🌴', img:'images/majhoul.jpg',
@@ -655,35 +657,35 @@ var PRODUCTS = [
   { id:'kaju', emoji:'🥜', img:'images/kaju.jpg',
     n:{ar:'كاجو',fr:'Noix de cajou',en:'Cashew'},
     d:{ar:'كاجو منتقى — مقرمش و لذيذ',fr:'Cajou sélectionnée — croquant',en:'Selected cashew — crunchy'},
-    variants:[ {g:250,price:35,img:'images/kaju.jpg'}, {g:500,price:60,img:'images/kaju.jpg'}, {g:1000,price:120,img:'images/kaju.jpg'} ]},
+    variants:[ {g:250,price:40,img:'images/kaju.jpg'}, {g:500,price:65,img:'images/kaju.jpg'}, {g:1000,price:125,img:'images/kaju.jpg'} ]},
   { id:'zbib', emoji:'🍇', img:'images/zbib.jpg',
     n:{ar:'زبيب',fr:'Raisins secs',en:'Raisins'},
     d:{ar:'زبيب حلو و طري — طبيعي 100%',fr:'Raisins secs sucrés et moelleux',en:'Sweet, soft raisins — natural'},
-    variants:[ {g:250,price:15,img:'images/zbib.jpg'}, {g:500,price:30,img:'images/zbib.jpg'}, {g:1000,price:60,img:'images/zbib.jpg'} ]},
+    variants:[ {g:250,price:20,img:'images/zbib.jpg'}, {g:500,price:35,img:'images/zbib.jpg'}, {g:1000,price:65,img:'images/zbib.jpg'} ]},
   { id:'tin', emoji:'🫒', img:'images/tin.jpg',
     n:{ar:'تين مجفف',fr:'Figues séchées',en:'Dried Figs'},
     d:{ar:'تين مجفف فاخر — غني بالألياف',fr:'Figues séchées premium',en:'Premium dried figs'},
-    variants:[ {g:250,price:25,img:'images/tin.jpg'}, {g:500,price:45,img:'images/tin.jpg'}, {g:1000,price:90,img:'images/tin.jpg'} ]},
+    variants:[ {g:250,price:30,img:'images/tin.jpg'}, {g:500,price:50,img:'images/tin.jpg'}, {g:1000,price:95,img:'images/tin.jpg'} ]},
   { id:'joz', emoji:'🌰', img:'images/joz.jpg',
     n:{ar:'جوز مقشر',fr:'Cerneaux de noix',en:'Walnut Kernels'},
     d:{ar:'جوز مقشر طبيعي منتقى',fr:'Cerneaux de noix naturels',en:'Natural walnut kernels'},
-    variants:[ {g:250,price:25,img:'images/joz.jpg'}, {g:500,price:45,img:'images/joz.jpg'}, {g:1000,price:90,img:'images/joz.jpg'} ]},
+    variants:[ {g:250,price:30,img:'images/joz.jpg'}, {g:500,price:50,img:'images/joz.jpg'}, {g:1000,price:95,img:'images/joz.jpg'} ]},
   { id:'loz', emoji:'🌰', img:'images/loz.jpg',
     n:{ar:'لوز طبيعي',fr:'Amandes naturelles',en:'Natural Almonds'},
     d:{ar:'لوز طبيعي كامل منتقى',fr:'Amandes entières sélectionnées',en:'Selected whole almonds'},
-    variants:[ {g:250,price:23,img:'images/loz.jpg'}, {g:500,price:47,img:'images/loz.jpg'}, {g:1000,price:95,img:'images/loz.jpg'} ]},
+    variants:[ {g:250,price:28,img:'images/loz.jpg'}, {g:500,price:52,img:'images/loz.jpg'}, {g:1000,price:100,img:'images/loz.jpg'} ]},
   { id:'fosto9', emoji:'🟢', img:'images/fosto9.jpg',
     n:{ar:'فستق',fr:'Pistaches',en:'Pistachios'},
     d:{ar:'فستق بالقشرة منتقى',fr:'Pistaches en coque sélectionnées',en:'Selected in-shell pistachios'},
-        variants:[ {g:250,price:37,img:'images/fosto9.jpg'}, {g:500,price:75,img:'images/fosto9.jpg'}, {g:1000,price:150,img:'images/fosto9.jpg'} ]},
+        variants:[ {g:250,price:42,img:'images/fosto9.jpg'}, {g:500,price:80,img:'images/fosto9.jpg'}, {g:1000,price:155,img:'images/fosto9.jpg'} ]},
   { id:'machmach', emoji:'🍑', img:'images/machmach.jpg',
     n:{ar:'مشمش مجفف',fr:'Abricots secs',en:'Dried Apricots'},
     d:{ar:'مشمش مجفف — حلو و طري، غني بالفيتامينات',fr:'Abricots secs — sucrés, moelleux et riches en vitamines',en:'Dried apricots — sweet, soft and vitamin-rich'},
-    variants:[ {g:250,price:42,img:'images/machmach.jpg'}, {g:500,price:85,img:'images/machmach.jpg'}, {g:1000,price:170,img:'images/machmach.jpg'} ]},
+    variants:[ {g:250,price:47,img:'images/machmach.jpg'}, {g:500,price:90,img:'images/machmach.jpg'}, {g:1000,price:175,img:'images/machmach.jpg'} ]},
   { id:'bar9o9', emoji:'🫐', img:'images/bar9o9.jpg',
     n:{ar:'برقوق مجفف',fr:'Pruneaux secs',en:'Dried Prunes'},
     d:{ar:'برقوق مجفف — لذيذ و مفيد للهضم',fr:'Pruneaux secs — délicieux et bons pour la digestion',en:'Dried prunes — delicious and digestive'},
-    variants:[ {g:500,price:20,img:'images/bar9o9.jpg'}, {g:1000,price:40,img:'images/bar9o9.jpg'} ]}
+    variants:[ {g:500,price:25,img:'images/bar9o9.jpg'}, {g:1000,price:45,img:'images/bar9o9.jpg'} ]}
 ];
   var TEA = [
   { id:'atay1', badge:'tea', emoji:'🍵',
@@ -705,29 +707,29 @@ var PRODUCTS = [
   { id:'3adas', emoji:'🟤', img:'images/3adas.jpg',
     n:{ar:'عدس',fr:'Lentilles',en:'Lentils'},
     d:{ar:'منتقى و مغربل — للحريرة',fr:'Sélectionnées — pour la harira',en:'Selected — for harira'},
-    variants:[ {g:1000, price:19, img:'images/3adas.jpg'} ]},
+    variants:[ {g:1000, price:24, img:'images/3adas.jpg'} ]},
   { id:'7ommos', emoji:'🟡', img:'images/7ommos.jpg',
     n:{ar:'حمص',fr:'Pois chiches',en:'Chickpeas'},
     d:{ar:'كبير الحبة — للحريرة و الطاجين',fr:'Gros grains — harira & tajine',en:'Large grains — harira & tagine'},
-    variants:[ {g:1000, price:21, img:'images/7ommos.jpg'} ]},
+    variants:[ {g:1000, price:26, img:'images/7ommos.jpg'} ]},
   { id:'lobya', emoji:'⚪', img:'images/lobya.jpg',
     n:{ar:'لوبيا بيضا',fr:'Haricots blancs',en:'White Beans'},
     d:{ar:'منتقاة — للطواجن و الشوربات',fr:'Sélectionnés — tajines & soupes',en:'Selected — tagines & soups'},
-    variants:[ {g:1000, price:22, img:'images/lobya.jpg'} ]},
+    variants:[ {g:1000, price:27, img:'images/lobya.jpg'} ]},
   { id:'fasolia', emoji:'🔴', img:'images/fasolia.jpg',
     n:{ar:'فاصوليا حمراء',fr:'Haricots rouges',en:'Red Beans'},
     d:{ar:'لذيذة و غنية بالبروتين',fr:'Savoureux et riches en protéines',en:'Tasty and protein-rich'},
-    variants:[ {g:1000, price:19, img:'images/fasolia.jpg'} ]},
+    variants:[ {g:1000, price:24, img:'images/fasolia.jpg'} ]},
   { id:'foul', emoji:'🟫', img:'images/foul.jpg',
     n:{ar:'فول جاف',fr:'Fèves',en:'Dried Fava Beans'},
     d:{ar:'منتقى — للأطباق التقليدية',fr:'Sélectionnées — plats traditionnels',en:'Selected — traditional dishes'},
-    variants:[ {g:1000, price:15, img:'images/foul.jpg'} ]},
+    variants:[ {g:1000, price:20, img:'images/foul.jpg'} ]},
   { id:'roz', emoji:'🍚', img:'images/roz1.jpg',
     n:{ar:'رز',fr:'Riz',en:'Rice'},
     d:{ar:'بنوعين — حسب استعمالك',fr:'Deux qualités — selon vos besoins',en:'Two grades — for your needs'},
     variants:[
-      {g:1000, price:45, img:'images/roz1.jpg', n:{ar:'النوع الأول ',fr:'Première qualité ',en:'First grade '}},
-      {g:1000, price:35, img:'images/roz2.jpg', n:{ar:'النوع الثاني ',fr:'Deuxième qualité ',en:'Second grade '}}
+      {g:1000, price:50, img:'images/roz1.jpg', n:{ar:'النوع الأول ',fr:'Première qualité ',en:'First grade '}},
+      {g:1000, price:40, img:'images/roz2.jpg', n:{ar:'النوع الثاني ',fr:'Deuxième qualité ',en:'Second grade '}}
     ]}
 ];
 
